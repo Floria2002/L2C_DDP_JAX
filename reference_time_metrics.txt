@@ -1,0 +1,100 @@
+# Extracted time-related quantities
+timestamp	2025-11-12 12:44:12.600309
+
+duration	subprblem1 (batched)	1974.35
+duration	subprblem2	871.45
+duration	subprblem1 (batched)	1362.23
+duration	subprblem2	842.35
+duration	a	5055.43
+duration	auxSys1time	9.86
+duration	g_reuse	28.39
+duration	auxSys1time	17.09
+duration	g_reuse	24.26
+duration	subprblem1 (batched)	1362.05
+duration	subprblem2	824.83
+duration	subprblem1 (batched)	1381.89
+duration	subprblem2	797.00
+duration	a	4370.25
+duration	auxSys1time	9.88
+duration	g_reuse	28.44
+duration	auxSys1time	10.05
+duration	g_reuse	15.60
+duration	subprblem1 (batched)	1366.54
+duration	subprblem2	819.23
+duration	subprblem1 (batched)	1386.15
+duration	subprblem2	846.68
+duration	a	4423.17
+duration	auxSys1time	9.67
+duration	g_reuse	50.28
+duration	auxSys1time	17.00
+duration	g_reuse	24.03
+duration	subprblem1 (batched)	1392.45
+duration	subprblem2	841.34
+duration	subprblem1 (batched)	1335.74
+duration	subprblem2	820.90
+duration	a	4394.82
+duration	auxSys1time	9.86
+duration	g_reuse	28.29
+duration	auxSys1time	17.19
+duration	g_reuse	24.10
+duration	subprblem1 (batched)	1403.25
+duration	subprblem2	829.93
+duration	subprblem1 (batched)	1329.41
+duration	subprblem2	836.87
+duration	a	4403.97
+duration	auxSys1time	9.94
+duration	g_reuse	28.54
+duration	auxSys1time	16.99
+duration	g_reuse	24.15
+duration	subprblem1 (batched)	1442.17
+duration	subprblem2	854.00
+duration	subprblem1 (batched)	1332.09
+duration	subprblem2	847.19
+duration	a	4480.04
+duration	auxSys1time	9.92
+duration	g_reuse	28.16
+duration	auxSys1time	16.67
+duration	g_reuse	23.66
+duration	subprblem1 (batched)	1449.83
+duration	subprblem2	833.78
+duration	subprblem1 (batched)	1325.63
+duration	subprblem2	874.70
+duration	a	4488.46
+duration	auxSys1time	9.96
+duration	g_reuse	30.38
+duration	auxSys1time	17.07
+duration	g_reuse	24.19
+duration	subprblem1 (batched)	1476.02
+duration	subprblem2	881.28
+duration	subprblem1 (batched)	1320.12
+duration	subprblem2	866.60
+duration	a	4548.57
+duration	auxSys1time	9.94
+duration	g_reuse	28.33
+duration	auxSys1time	17.10
+duration	g_reuse	24.15
+duration	subprblem1 (batched)	1332.80
+duration	subprblem2	886.71
+duration	subprblem1 (batched)	1496.27
+duration	subprblem2	871.08
+duration	a	4591.47
+duration	auxSys1time	9.90
+duration	g_reuse	29.51
+duration	auxSys1time	17.04
+duration	g_reuse	24.18
+duration	subprblem1 (batched)	1331.04
+duration	subprblem2	877.36
+duration	subprblem1 (batched)	1329.58
+duration	subprblem2	892.90
+duration	a	4435.36
+duration	auxSys1time	9.85
+duration	g_reuse	30.33
+duration	auxSys1time	17.09
+duration	g_reuse	24.28
+
+# Summary by label (ms): count, mean, min, max
+summary	a	count=10	mean=4519.15	min=4370.25	max=5055.43
+summary	auxSys1time	count=20	mean=13.10	min=9.67	max=17.19
+summary	g_reuse	count=20	mean=27.16	min=15.60	max=50.28
+summary	subprblem1 (batched)	count=20	mean=1406.48	min=1320.12	max=1974.35
+summary	subprblem2	count=20	mean=850.81	min=797.00	max=892.90
